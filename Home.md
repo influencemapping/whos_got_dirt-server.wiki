@@ -1,5 +1,7 @@
 ## API Documentation
 
+You may read each API's documentation at:
+
 * [CorpWatch](http://api.corpwatch.org/)
 * [LittleSis](https://api.littlesis.org/)
 * [OpenCorporates](https://api.opencorporates.com/)
@@ -9,7 +11,7 @@
 
 ## API Keys
 
-You may register for an API key for the following APIs:
+You may register for an API key for each API at:
 
 * [CorpWatch](http://api.corpwatch.org/register.php)
 * [LittleSis](http://api.littlesis.org/register) **required**
@@ -19,6 +21,8 @@ You may register for an API key for the following APIs:
 * [Poderopedia](https://poderopedia.3scale.net/login) **required**
 
 ## API Terms & Conditions
+
+Please read each API's terms and conditions before using its data:
 
 * [CorpWatch](http://api.corpwatch.org/register.php)
 * [CrunchBase](http://data.crunchbase.com/page/accessing-the-dataset) CC-BY-NC 4.0
