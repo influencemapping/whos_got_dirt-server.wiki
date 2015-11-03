@@ -1,4 +1,4 @@
-## Documentation
+## API Documentation
 
 * [CorpWatch](http://api.corpwatch.org/)
 * [LittleSis](https://api.littlesis.org/)
@@ -7,7 +7,7 @@
 * [OpenOil](http://openoil.net/openoil-api/)
 * [Poderopedia](http://api.poderopedia.org/)
 
-## Keys
+## API Keys
 
 You may register for an API key for the following APIs:
 
